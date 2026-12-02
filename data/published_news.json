@@ -2788,5 +2788,41 @@
     "publication_date": "2026-11-30T00:00:00+00:00",
     "published_date": "2026-11-30T19:58:43.996863+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "0578a492dd719d53",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-01T16:30:00+00:00",
+    "published_date": "2026-12-02T04:02:20.018451+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "1b073a0bfb06fec6",
+    "title": "YouTube 2026 top creators, songs, podcasts, and trending topics in the U.S.",
+    "url": "https://blog.youtube/culture-and-trends/youtube-2026-top-creators-songs-podcasts-trends/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-01T14:00:00+00:00",
+    "published_date": "2026-12-02T04:03:12.952583+00:00",
+    "category": "youtube"
+  },
+  {
+    "id": "b8b460ade3ce8952",
+    "title": "YouTube Recap 2026 is here",
+    "url": "https://blog.youtube/news-and-events/youtube-recap-2026/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-01T14:00:00+00:00",
+    "published_date": "2026-12-02T04:03:14.720016+00:00",
+    "category": "youtube"
+  },
+  {
+    "id": "4fa80021a48c6614",
+    "title": "How agents are reshaping software engineering",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-11-30T17:00:00+00:00",
+    "published_date": "2026-12-02T04:03:17.245114+00:00",
+    "category": "ai_tools"
   }
 ]
