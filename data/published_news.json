@@ -2869,5 +2869,50 @@
     "publication_date": "2026-12-02T00:00:00+00:00",
     "published_date": "2026-12-03T08:46:26.659194+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "c12dde1a71d4e54c",
+    "title": "Meta Continues Sextortion Crackdown With Enhanced Detection and Law Enforcement Collaboration",
+    "url": "https://about.fb.com/news/2026/12/meta-continues-sextortion-crackdown-with-enhanced-detection-and-law-enforcement-collaboration/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-04T15:00:37+00:00",
+    "published_date": "2026-12-04T15:41:46.952537+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "a25ad087ee713682",
+    "title": "Messaging Interoperability: WhatsApp brings group messaging to third-party chats in Europe",
+    "url": "https://about.fb.com/news/2026/12/messaging-interoperability-whatsapp-brings-group-messaging-to-third-party-chats-in-europe/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-04T10:00:25+00:00",
+    "published_date": "2026-12-04T15:41:53.808866+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "75e5dd0c4a7c72c1",
+    "title": "Introducing mid-conversation instructions in the Gemini API",
+    "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-03T18:00:00+00:00",
+    "published_date": "2026-12-04T15:41:56.466964+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "d6b6a32a1b442e60",
+    "title": "The latest AI news we announced in November 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-03T17:00:00+00:00",
+    "published_date": "2026-12-04T15:41:59.526368+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "5a742352511d15fe",
+    "title": "Meet Muse Charm, the First Device Made Just for Your Muse",
+    "url": "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-03T14:00:27+00:00",
+    "published_date": "2026-12-04T15:42:06.693710+00:00",
+    "category": "instagram_meta"
   }
 ]
