@@ -2914,5 +2914,50 @@
     "publication_date": "2026-12-03T14:00:27+00:00",
     "published_date": "2026-12-04T15:42:06.693710+00:00",
     "category": "instagram_meta"
+  },
+  {
+    "id": "155321fc81413a41",
+    "title": "How we're protecting and rewarding artists as AI changes music",
+    "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-04T21:40:00+00:00",
+    "published_date": "2026-12-05T16:07:45.506225+00:00",
+    "category": "youtube"
+  },
+  {
+    "id": "7dd96501f27b5a89",
+    "title": "Expanding AI access for California’s public servants",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-04T16:00:00+00:00",
+    "published_date": "2026-12-05T16:07:51.110129+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "d5586bff1aad9fb6",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-04T00:00:00+00:00",
+    "published_date": "2026-12-05T16:07:54.661679+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "4cb875fa8c036c79",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-03T14:00:00+00:00",
+    "published_date": "2026-12-05T16:08:05.612700+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "3a538bff38163b68",
+    "title": "3 Gemini holiday trends — and prompts to try",
+    "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-03T14:00:00+00:00",
+    "published_date": "2026-12-05T16:08:07.589287+00:00",
+    "category": "ai_tools"
   }
 ]
