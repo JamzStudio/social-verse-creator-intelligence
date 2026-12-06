@@ -2959,5 +2959,14 @@
     "publication_date": "2026-12-03T14:00:00+00:00",
     "published_date": "2026-12-05T16:08:07.589287+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "4f74d0be62886077",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-05T09:00:00+00:00",
+    "published_date": "2026-12-06T16:10:37.479651+00:00",
+    "category": "ai_tools"
   }
 ]
