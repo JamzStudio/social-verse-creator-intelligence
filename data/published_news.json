@@ -3049,5 +3049,50 @@
     "publication_date": "2026-12-08T12:00:20+00:00",
     "published_date": "2026-12-08T19:20:35.659681+00:00",
     "category": "instagram_meta"
+  },
+  {
+    "id": "b02685388795e965",
+    "title": "Introducing ReelTalk: Jimmy Rees asks what shapes your Instagram algorithms",
+    "url": "https://about.fb.com/news/2026/12/introducing-reeltalk-jimmy-rees-asks-what-shapes-your-instagram-algorithms/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-09T21:26:36+00:00",
+    "published_date": "2026-12-09T22:07:44.301064+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "9aaa3714ce73d712",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-09T18:00:00+00:00",
+    "published_date": "2026-12-09T22:07:46.089350+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "8e6b1c07d0ac437b",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-09T16:00:00+00:00",
+    "published_date": "2026-12-09T22:07:56.936897+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "cef9dfb78b4e2a58",
+    "title": "Helping Older Adults Stay Safe From Scams",
+    "url": "https://about.fb.com/news/2026/12/helping-older-adults-stay-safe-from-scams/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-09T12:00:59+00:00",
+    "published_date": "2026-12-09T22:07:58.555004+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "d07834eb3d561c92",
+    "title": "How much water and electricity does AI use?",
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-09T09:00:00+00:00",
+    "published_date": "2026-12-09T22:08:06.614430+00:00",
+    "category": "ai_tools"
   }
 ]
