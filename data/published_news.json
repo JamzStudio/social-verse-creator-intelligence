@@ -3094,5 +3094,50 @@
     "publication_date": "2026-12-09T09:00:00+00:00",
     "published_date": "2026-12-09T22:08:06.614430+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "7ece8811cec0e5df",
+    "title": "New updates to SynthID Detector",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-10T17:00:00+00:00",
+    "published_date": "2026-12-10T23:46:16.830628+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "b2c90614b5e44038",
+    "title": "Playground is expanding to more countries and languages around the world.",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-10T17:00:00+00:00",
+    "published_date": "2026-12-10T23:46:18.327422+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "da98d010a0f8efcc",
+    "title": "Search Live adds new visual responses for your voice conversations.",
+    "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-10T17:00:00+00:00",
+    "published_date": "2026-12-10T23:46:19.974324+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "639d052db2ca45c7",
+    "title": "Less busywork, more room to grow: Muse for Small Business launches in Australia",
+    "url": "https://about.fb.com/news/2026/12/muse-for-small-business-launches-in-australia/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-10T16:00:49+00:00",
+    "published_date": "2026-12-10T23:46:22.844600+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "602b992b84b90155",
+    "title": "Starting a new chapter for books on YouTube",
+    "url": "https://blog.youtube/news-and-events/new-chapter-books-youtube/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-10T16:00:00+00:00",
+    "published_date": "2026-12-10T23:46:25.164257+00:00",
+    "category": "youtube"
   }
 ]
