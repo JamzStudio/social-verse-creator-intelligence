@@ -3193,5 +3193,50 @@
     "publication_date": "2026-12-10T08:00:00+00:00",
     "published_date": "2026-12-12T22:56:28.361593+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "974ad9b2839a5e5f",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-14T20:00:00+00:00",
+    "published_date": "2026-12-15T03:15:25.407766+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "db0dc8bb8f489155",
+    "title": "Meet Skydive",
+    "url": "https://openai.com/index/meet-skydive",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-14T18:00:00+00:00",
+    "published_date": "2026-12-15T03:15:28.515117+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "07658956d3a44794",
+    "title": "Is insurance the answer?",
+    "url": "https://openai.com/index/is-insurance-the-answer",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-14T18:00:00+00:00",
+    "published_date": "2026-12-15T03:15:32.159688+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "062ab09e0119b326",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "url": "https://openai.com/index/preserving-human-understanding",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-14T12:00:00+00:00",
+    "published_date": "2026-12-15T03:15:34.606282+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "be7dd943d5814661",
+    "title": "How teams across MIXI build software with Codex",
+    "url": "https://openai.com/business/customer-stories/mixi-codex",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-14T00:00:00+00:00",
+    "published_date": "2026-12-15T03:15:39.295206+00:00",
+    "category": "ai_tools"
   }
 ]
