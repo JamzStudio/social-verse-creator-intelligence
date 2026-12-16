@@ -3238,5 +3238,50 @@
     "publication_date": "2026-12-14T00:00:00+00:00",
     "published_date": "2026-12-15T03:15:39.295206+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "4e15380ee7ce05b5",
+    "title": "The judgement bubble",
+    "url": "https://openai.com/index/the-judgement-bubble",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-15T18:00:00+00:00",
+    "published_date": "2026-12-16T02:49:29.238382+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "e86aae62215a24bc",
+    "title": "Dynamic Weird Machine Programming",
+    "url": "https://openai.com/index/dynamic-weird-machine-programming",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-15T18:00:00+00:00",
+    "published_date": "2026-12-16T02:49:31.413094+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "472a13cd5b8ace52",
+    "title": "A more helpful creative agent in Google Flow",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-15T18:00:00+00:00",
+    "published_date": "2026-12-16T02:49:32.747121+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "d479c9a88cf52121",
+    "title": "How Gemini 4 is helping scientists accelerate their research",
+    "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-15T17:30:00+00:00",
+    "published_date": "2026-12-16T02:49:34.271892+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "f27cf66014330c85",
+    "title": "The best of YouTube on TVs in 2026",
+    "url": "https://blog.youtube/news-and-events/best-youtube-on-tv-2026/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-15T16:00:00+00:00",
+    "published_date": "2026-12-16T02:49:35.774384+00:00",
+    "category": "youtube"
   }
 ]
