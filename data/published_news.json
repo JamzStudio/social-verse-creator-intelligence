@@ -3328,5 +3328,50 @@
     "publication_date": "2026-12-16T05:24:13+00:00",
     "published_date": "2026-12-16T17:48:16.375123+00:00",
     "category": "instagram_meta"
+  },
+  {
+    "id": "a9e79e8ade0e8634",
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "url": "https://openai.com/business/customer-stories/perfectted",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-17T00:00:00+00:00",
+    "published_date": "2026-12-17T13:59:37.456432+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "604b7ae9f863c963",
+    "title": "Tell Your Story With New Muse Image and Video Features",
+    "url": "https://about.fb.com/news/2026/12/introducing-muse-image-2-muse-video-2-new-ai-features/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-16T10:00:38+00:00",
+    "published_date": "2026-12-17T13:59:39.155541+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "b9e09e746230010f",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-16T00:00:00+00:00",
+    "published_date": "2026-12-17T13:59:41.454403+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "620dd4cd8a62a45f",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-16T00:00:00+00:00",
+    "published_date": "2026-12-17T13:59:43.999789+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "3681d10be0013ba1",
+    "title": "How scientists really use AI, according to new data",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-15T15:00:00+00:00",
+    "published_date": "2026-12-17T13:59:46.232256+00:00",
+    "category": "ai_tools"
   }
 ]
