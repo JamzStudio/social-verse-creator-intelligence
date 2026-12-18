@@ -3373,5 +3373,50 @@
     "publication_date": "2026-12-15T15:00:00+00:00",
     "published_date": "2026-12-17T13:59:46.232256+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "3ccaf8453770a17c",
+    "title": "Inside The Human Element, Johnny Harris’s new documentary series",
+    "url": "https://blog.youtube/creator-and-artist-stories/johnny-harris-human-element-interview/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-17T19:00:00+00:00",
+    "published_date": "2026-12-18T13:40:28.574997+00:00",
+    "category": "youtube"
+  },
+  {
+    "id": "87588e29dd0215bb",
+    "title": "Global post-election report",
+    "url": "https://openai.com/index/global-post-election-report",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-17T17:00:00+00:00",
+    "published_date": "2026-12-18T13:40:30.344379+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "c55ac896ce09b958",
+    "title": "Introducing EmbeddingGemma for Biomedicine",
+    "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-17T17:00:00+00:00",
+    "published_date": "2026-12-18T13:40:32.227392+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "5780ebee5f59eacf",
+    "title": "What artists taught us about creative tools in 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-17T14:00:00+00:00",
+    "published_date": "2026-12-18T13:40:35.069087+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "f8597ba7e7e55ba5",
+    "title": "YouTube AAPI Gala honors Lilly Singh and Watcher creators Ryan Bergara and Steven Lim",
+    "url": "https://blog.youtube/news-and-events/youtube-aapi-gala-lilly-singh-watcher/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-16T13:35:00+00:00",
+    "published_date": "2026-12-18T13:40:36.623442+00:00",
+    "category": "youtube"
   }
 ]
