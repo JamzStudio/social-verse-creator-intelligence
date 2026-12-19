@@ -3418,5 +3418,50 @@
     "publication_date": "2026-12-16T13:35:00+00:00",
     "published_date": "2026-12-18T13:40:36.623442+00:00",
     "category": "youtube"
+  },
+  {
+    "id": "9de54abae847f411",
+    "title": "Meta’s 2026 Highlights: Muse, AI Glasses, and Building a Positive AI Future",
+    "url": "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-18T20:00:47+00:00",
+    "published_date": "2026-12-19T12:58:01.173448+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "5deaeedc4f145dbf",
+    "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-18T16:00:00+00:00",
+    "published_date": "2026-12-19T12:58:02.495332+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "88f5bfc0a828ea1a",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T11:30:00+00:00",
+    "published_date": "2026-12-19T12:58:03.934071+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "88243b2551bd3a7b",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T08:00:00+00:00",
+    "published_date": "2026-12-19T12:58:05.281447+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "59a3bc9939b05d6b",
+    "title": "Introducing GPT-Live-1.2 with full-duplex video",
+    "url": "https://openai.com/index/introducing-gpt-live-1-2",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T08:00:00+00:00",
+    "published_date": "2026-12-19T12:58:09.249311+00:00",
+    "category": "ai_tools"
   }
 ]
