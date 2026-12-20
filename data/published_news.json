@@ -3463,5 +3463,41 @@
     "publication_date": "2026-12-18T08:00:00+00:00",
     "published_date": "2026-12-19T12:58:09.249311+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "5bd559d3620895a8",
+    "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+    "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T00:00:00+00:00",
+    "published_date": "2026-12-20T13:04:03.719500+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "cafa28babd98a68f",
+    "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+    "url": "https://openai.com/business/customer-stories/qodo",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T00:00:00+00:00",
+    "published_date": "2026-12-20T13:04:06.580596+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "d83a856607b58afd",
+    "title": "Market beyond your means",
+    "url": "https://openai.com/index/market-beyond-your-means",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T00:00:00+00:00",
+    "published_date": "2026-12-20T13:04:08.030503+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "30bc467cf00aa228",
+    "title": "From better models to faster inference with Etched",
+    "url": "https://openai.com/index/faster-inference-with-etched",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-18T00:00:00+00:00",
+    "published_date": "2026-12-20T13:04:10.819417+00:00",
+    "category": "ai_tools"
   }
 ]
