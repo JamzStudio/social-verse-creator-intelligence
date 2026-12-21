@@ -3499,5 +3499,23 @@
     "publication_date": "2026-12-18T00:00:00+00:00",
     "published_date": "2026-12-20T13:04:10.819417+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "9935b53850acd722",
+    "title": "Introducing OpenAI Voyager",
+    "url": "https://openai.com/index/voyager",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-21T14:00:00+00:00",
+    "published_date": "2026-12-21T16:40:31.998138+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "7686e777aa8296aa",
+    "title": "The next generation of game development",
+    "url": "https://openai.com/index/next-generation-game-development",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-21T05:44:00+00:00",
+    "published_date": "2026-12-21T16:40:35.104756+00:00",
+    "category": "ai_tools"
   }
 ]
