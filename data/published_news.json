@@ -3517,5 +3517,41 @@
     "publication_date": "2026-12-21T05:44:00+00:00",
     "published_date": "2026-12-21T16:40:35.104756+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "485b3725f878d0a2",
+    "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+    "url": "https://openai.com/index/chatgpt-financial-services-updates",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-22T19:00:00+00:00",
+    "published_date": "2026-12-23T14:40:15.915006+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "bcb138e2775990be",
+    "title": "An update on OpenAI’s approach to safety cases",
+    "url": "https://openai.com/index/openai-safety-cases-update",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-22T12:00:00+00:00",
+    "published_date": "2026-12-23T14:40:16.795430+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "f0d10c2831494cc6",
+    "title": "Opening an OpenAI Office in Canada",
+    "url": "https://openai.com/index/opening-an-openai-office-in-canada",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-22T00:00:00+00:00",
+    "published_date": "2026-12-23T14:40:18.634633+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "7bcfd617ed679f32",
+    "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+    "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-21T00:00:00+00:00",
+    "published_date": "2026-12-23T14:40:47.939601+00:00",
+    "category": "ai_tools"
   }
 ]
