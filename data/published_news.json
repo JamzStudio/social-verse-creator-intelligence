@@ -3553,5 +3553,50 @@
     "publication_date": "2026-12-21T00:00:00+00:00",
     "published_date": "2026-12-23T14:40:47.939601+00:00",
     "category": "ai_tools"
+  },
+  {
+    "id": "f84f0966635c8550",
+    "title": "Emily D. Baker on the power of live streaming and memberships",
+    "url": "https://blog.youtube/creator-and-artist-stories/youtube-live-features-monetization-emily-d-baker/",
+    "source": "YouTube Blog",
+    "publication_date": "2026-12-23T17:00:00+00:00",
+    "published_date": "2026-12-24T14:40:26.858305+00:00",
+    "category": "youtube"
+  },
+  {
+    "id": "7c825765ca7384c2",
+    "title": "Animating worlds",
+    "url": "https://openai.com/index/animating-worlds",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-23T00:00:00+00:00",
+    "published_date": "2026-12-24T14:40:39.432119+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "4fab33da78714cc2",
+    "title": "A Sonnet for Another Machine",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "source": "OpenAI News",
+    "publication_date": "2026-12-23T00:00:00+00:00",
+    "published_date": "2026-12-24T14:41:24.820521+00:00",
+    "category": "ai_tools"
+  },
+  {
+    "id": "7cc1a4a1158002c3",
+    "title": "Muse Network: Connect Your Muses and Get More Done Together",
+    "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/",
+    "source": "Meta Newsroom",
+    "publication_date": "2026-12-21T20:20:58+00:00",
+    "published_date": "2026-12-24T14:41:40.341464+00:00",
+    "category": "instagram_meta"
+  },
+  {
+    "id": "71e961dcc15b7cd5",
+    "title": "70 of our most helpful tips and prompts of 2026",
+    "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+    "source": "Google AI Blog",
+    "publication_date": "2026-12-21T16:00:00+00:00",
+    "published_date": "2026-12-24T14:41:41.644514+00:00",
+    "category": "ai_tools"
   }
 ]
